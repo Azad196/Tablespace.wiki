@@ -146,6 +146,9 @@
 ## 4. Commands to check undo tablespace utilization?
 ### Ans : 
 
+<img width="1032" height="198" alt="image" src="https://github.com/user-attachments/assets/47ee9299-00a2-4ecd-bcce-b7d378adc77f" />
+
+<img width="1162" height="152" alt="image" src="https://github.com/user-attachments/assets/bf46fe39-b77c-40f7-8edb-4f879cc1f418" />
 
 ## 5. How to Drop undo datafile?
 ### Ans : When trying to drop this datafile, it gives error
